@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>B站账号切换</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>B站账号切换</h1>
+    <p id="session">正在读取登录状态…</p>
+  </header>
+  <main>
+    <div class="actions">
+      <button id="save" class="primary" type="button" disabled>保存当前账号</button>
+      <button id="add" type="button" disabled>添加其他账号</button>
+      <button id="open" class="primary" type="button" hidden>打开 B 站</button>
+    </div>
+    <p id="status" role="status" aria-live="polite" hidden></p>
+    <section aria-labelledby="accounts-heading">
+      <h2 id="accounts-heading">已保存账号</h2>
+      <ul id="accounts"></ul>
+      <p id="empty" class="empty" hidden>保存当前账号后，它就会显示在这里。</p>
+    </section>
+  </main>
+</body>
+</html>
